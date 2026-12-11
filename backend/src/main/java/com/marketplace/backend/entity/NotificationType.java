@@ -1,0 +1,14 @@
+package com.marketplace.backend.entity;
+
+public enum NotificationType {
+    ESTOQUE_ZERADO,
+    NOVO_PEDIDO,
+    PEDIDO_CONFIRMADO,
+    PEDIDO_FALHOU,
+    PEDIDO_CANCELADO,
+    PEDIDO_ENVIADO,
+    PEDIDO_ENTREGUE,
+    PAGAMENTO_APROVADO,
+    PAGAMENTO_RECUSADO,
+    ESTORNO_REALIZADO
+}

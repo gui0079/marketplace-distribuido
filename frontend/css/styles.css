@@ -1,0 +1,45 @@
+body {
+    background-color: #f8f9fa;
+    min-height: 100vh;
+}
+
+.product-card-img {
+    height: 190px;
+    object-fit: cover;
+    background-color: #e9ecef;
+}
+
+.product-thumb {
+    width: 72px;
+    height: 72px;
+    object-fit: cover;
+    cursor: pointer;
+    border: 2px solid transparent;
+    border-radius: 4px;
+}
+
+.product-thumb.active {
+    border-color: #0d6efd;
+}
+
+.product-main-img {
+    max-height: 380px;
+    width: 100%;
+    object-fit: contain;
+    background-color: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+}
+
+.cart-thumb {
+    width: 64px;
+    height: 64px;
+    object-fit: cover;
+    border-radius: 4px;
+    background-color: #e9ecef;
+}
+
+.notification-unread {
+    background-color: #eef5ff;
+    border-left: 4px solid #0d6efd;
+}
